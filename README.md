@@ -11,6 +11,26 @@ DashStat turns an affordable **ESP32-2432S028R (Cheap Yellow Display / CYD)** in
 
 ---
 
+## 📸 Screenshots
+
+| Boot Splash | Main Dashboard |
+| :---: | :---: |
+| ![Boot Splash](docs/images/01_boot.png) | ![Main Dashboard](docs/images/02_dashboard.png) |
+
+| Live Telemetry Matrix | Live Sensor Chart |
+| :---: | :---: |
+| ![Live Telemetry Matrix](docs/images/03_live_grid.png) | ![Live Sensor Chart](docs/images/04_live_chart.png) |
+
+| Trip Computer & Drag Modes | Read-Only DTC Diagnostics |
+| :---: | :---: |
+| ![Trip Computer & Drag Modes](docs/images/05_trip.png) | ![Read-Only DTC Diagnostics](docs/images/06_diagnostics.png) |
+
+| Settings Carousel | About Screen |
+| :---: | :---: |
+| ![Settings Carousel](docs/images/07_settings.png) | ![About Screen](docs/images/08_about.png) |
+
+---
+
 ## ✨ Key Features
 
 - **100% ECU Read-Only Safety (`CommandGuard`):** Strict kernel-level whitelist only permits read-only OBD-II queries (`Mode 01`, `03`, `07`, `09`) and safe ELM327 `AT` commands. Destructive commands (`Mode 04/14` Clear DTC, actuator tests, UDS writes/resets) are permanently blocked and verified by unit tests.
